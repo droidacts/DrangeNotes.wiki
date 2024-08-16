@@ -1,7 +1,7 @@
 
 * What's news:
 
-First public test release (0.93-3), a.k.a. open testing release, is out on Play Store.
+Test release version 0.95-3 is out on Play Store.
 
 * How to install
 
